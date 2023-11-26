@@ -1,6 +1,6 @@
 # Indice
 ## 0. [Home](https://github.com/LuisARodriguezA/PETinador/wiki)
-## 1. [Contexto](https://github.com/LuisARodriguezA/PETinador/Contexto)
+## 1. [Contexto](https://github.com/LuisARodriguezA/PETinador/wiki/Contexto)
 ## 2. [Diseño de la solución](https://github.com/LuisARodriguezA/PETinador/wiki/Diseño-de-la-solución)
 ## 3. [Diseño e implementación del case](https://github.com/LuisARodriguezA/PETinador/wiki/Diseño-e-implementación-del-case)
 ## 4. [Diseño e implementación electrónica](https://github.com/LuisARodriguezA/PETinador/wiki/Diseño-e-implementación-electrónica)
