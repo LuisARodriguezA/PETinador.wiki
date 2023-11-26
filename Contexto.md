@@ -7,6 +7,7 @@ Este proyecto se desarrollo en el espacio de la clase de [**Taller de Ingenierí
 Aquí algunas imágenes de nuestro trabajo
 
 [[https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/20230828_091844.jpg|Primer clase de electrónica]]
+[[https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/20230925_083237.mp4]]
 
 ## Fuentes
 Para leer un resumen muy una descipción de nuestros objetivos puedes referirte a:
