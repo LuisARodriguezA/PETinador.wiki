@@ -1,1 +1,11 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus quis fringilla sapien. Pellentesque et ligula erat. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis fringilla eu velit a tincidunt. Suspendisse at est id tellus feugiat blandit. Aliquam egestas sapien tellus, nec eleifend lacus porttitor eu. Sed ullamcorper velit eu augue ultricies, nec lacinia mauris dignissim. Nullam vestibulum metus a congue auctor. Curabitur sagittis purus vitae turpis gravida, non egestas mi consectetur. Vivamus fringilla ipsum felis, sit amet gravida lorem lacinia in. Vestibulum nec tincidunt orci, sed pharetra velit.
+## Contexto
+El proyecto PETinador nace como respuesta a la latente necesidad de la comunidad universitaria de la [UNAL](https://unal.edu.co/) sobre el acceso a tecnologías de impresión 3D. Aunque es verdad que la universidad presenta varios espacios para realizar impresiones de alta calidad, todavía existe un gran obstáculo para el estudiante promedio que es el de comprar o financiar el material PLA usado en estas impresiones.
+
+## Desarrollo
+Este proyecto se desarrollo en el espacio de la clase de [**Taller de Ingeniería Electrónica**](https://liascript.github.io/course/?https://raw.githubusercontent.com/johnnycubides/taller-ing-electronical-UNAL/main/README.md#1) en la [**Universidad Nacional de Colombia**](https://unal.edu.co/) a lo largo de la cual se realizaron clases magistrales alrededor de los temas de electrónica básica. Los apuntes realizados durante estas clases se pueden encontrar en la carpeta [000 Apuntes](https://github.com/LuisARodriguezA/PETinador/tree/main/000%20Apuntes) al igual que los videos y fotos en [002 Fotos y videos ELEC](https://github.com/LuisARodriguezA/PETinador/tree/main/002%20Fotos%20y%20videos%20ELEC)
+
+## Fuentes
+Para leer un resumen muy una descipción de nuestros objetivos puedes referirte a:
+* [Resumen](https://github.com/LuisARodriguezA/PETinador/blob/main/001%20IngeniaFuturo/RESUMENPETinadorExtrusora%20de%20filamentoPET_RUBIANO_TELLEZ.pdf)
+* [Póster explicativo](https://github.com/LuisARodriguezA/PETinador/blob/main/001%20IngeniaFuturo/POSTERPETinador_RUBIANO_TELLEZ.pptx.pdf)
+* [Presentación promocional](https://www.canva.com/design/DAFsw-j3sCE/FWs0MX6IstmFjjXjnOOsIA/view)
