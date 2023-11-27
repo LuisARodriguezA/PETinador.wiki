@@ -1,4 +1,4 @@
-## Explicación del circuito
+## Circuito
 El diseño se divide fundamentalmente en dos partes principales: el sensor de temperatura y el calentador. En un momento dado, nos enfrentamos a la necesidad de adquirir un transistor, específicamente uno de tipo PNP en lugar de NPN, lo cual resolvimos incorporando otro transistor (NPN) para facilitar el cambio, garantizando que recibiera cero voltios en la entrada cada vez que enviábamos una señal a través del pin de veintitrés.
 
 Cuando se emite una señal por el pin de veintitrés, el transistor NPN se activa al recibir tres voltios en la base. Esta activación cierra el circuito que conduce a GD, reduciendo así los voltios en la base del primer transistor a cero, lo que provoca su activación. Este proceso genera calor en la entrada y, por ende, en el calentador.
@@ -6,3 +6,6 @@ Cuando se emite una señal por el pin de veintitrés, el transistor NPN se activ
 En caso de desactivarse la base del primer transistor, se permitiría que doce voltios fluyeran hacia la base del segundo transistor, evitando la activación del calentador. El control de esta activación o desactivación se logra a través del sensor de temperatura, que cuenta con tres pines: uno a GD, otro a tres voltios, y el tercero (Q) que transmite información. Este último se conecta al pin de veintidós de la SP para recibir la información sobre la temperatura en grados Celsius, lo cual regula el paso de corriente en el pin de veintitrés.
 
 Adicionalmente, el circuito incluye un conector Jack para suministrar los doce voltios necesarios. Asimismo, se integra un regulador de voltaje (A.M.S. 1117) que, conectado a G.D., convierte los doce voltios de entrada en cinco voltios de salida, destinados a alimentar la SP. Por último, se incorpora un capacitor que, según la explicación del profesor, se conecta al AL E.S.P. y al G.N.D., brindando mayor estabilidad al sistema SP
+
+![134c49cd-e7a9-4927-988e-b3919dfac40e](https://github.com/LuisARodriguezA/PETinador/assets/147554318/11168d5e-fab3-452f-8c96-3dff18acab60)
+_Foto del circuito del PETinador_
