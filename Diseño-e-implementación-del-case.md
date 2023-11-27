@@ -12,3 +12,5 @@ Para la fuente de alimentación se implemento un
 ### _Winder_
 
 ### Almacenamiento y alimentador
+
+### Piezas en 3D 
