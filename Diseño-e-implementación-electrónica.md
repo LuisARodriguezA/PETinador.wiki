@@ -8,4 +8,11 @@ En caso de desactivarse la base del primer transistor, se permitiría que doce v
 Adicionalmente, el circuito incluye un conector Jack para suministrar los doce voltios necesarios. Asimismo, se integra un regulador de voltaje (A.M.S. 1117) que, conectado a G.D., convierte los doce voltios de entrada en cinco voltios de salida, destinados a alimentar la SP. Por último, se incorpora un capacitor que, según la explicación del profesor, se conecta al AL E.S.P. y al G.N.D., brindando mayor estabilidad al sistema SP
 
 ![134c49cd-e7a9-4927-988e-b3919dfac40e](https://github.com/LuisARodriguezA/PETinador/assets/147554318/11168d5e-fab3-452f-8c96-3dff18acab60)
-_Foto del circuito del PETinador_
+_Foto del circuito general del PETinador_
+
+## PCB
+![daa8461f-38b8-4e06-9164-b40a8fbf9f47](https://github.com/LuisARodriguezA/PETinador/assets/147554318/c931b367-1129-4d96-aa56-4f9ed3698621)
+_Esquema del circuito del PETinador_
+
+![d3a70428-135a-4d30-a6f1-a2d42a1c8344](https://github.com/LuisARodriguezA/PETinador/assets/147554318/c15fd36f-3bf4-4b4b-a43a-16714dc4a022)
+_Foto del diseño de la PCB del PETinador_
