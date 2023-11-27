@@ -1,5 +1,5 @@
 ## Código
-
+[Codigo PETinador](https://github.com/LuisARodriguezA/PETinador/blob/8c4af4d4cf052cd8c6f35a62bd9d934c8a4db28a/004%20Software/Codigo)
 ## Explicación del codigo
 Se importan las bibliotecas necesarias, como machine, dos librerías para el manejo del sensor, y la biblioteca 'time' para controlar los intervalos temporales entre las ejecuciones.
 
