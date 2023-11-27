@@ -6,4 +6,5 @@
 *Antes de comenzar el proyecto, sería prudente examinar qué partes y componentes están disponibles para el grupo y si cumplen satisfactoriamente su función. Esto es especialmente relevante debido a que el motor recomendado resulta difícil de encontrar en Colombia a precios accesibles.
 # Referentes
 Petamentor 2: https://petamentor2.com/
+
 Petamentor 1: https://www.thingiverse.com/thing:6090725
