@@ -1,4 +1,4 @@
-## Código sobre las diferentes pruebas unitarias de sensores y actuadores
+## Código
 
 ## Explicación del codigo
 Se importan las bibliotecas necesarias, como machine, dos librerías para el manejo del sensor, y la biblioteca 'time' para controlar los intervalos temporales entre las ejecuciones.
