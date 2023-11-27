@@ -14,7 +14,7 @@ _Foto del circuito NO que funciono_
 ![f3215d6c-120f-40db-93b1-8f544b28786b](https://github.com/LuisARodriguezA/PETinador/assets/147554318/b9841265-6fbb-4b53-bf2d-a2b7cd6fc5b6)
 _Foto del circuito que funciono_
 
-##Heatblock
+## Heatblock
 ### Por un funcionamiento defectuoso de la maquina y error humano ocurrió que se creo un tapon de plástico en el heatblock lo que impidió el paso de mas plástico y detuvo el funcionamiento de la maquina como tal hasta que fuera resuelto.   
 
 ![bc2ca7ef-de09-4d3f-8cee-9684a835d296](https://github.com/LuisARodriguezA/PETinador/assets/147554318/364cbd2e-2d42-47f3-a8ae-8f60c354233a)
