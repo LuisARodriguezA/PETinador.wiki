@@ -1,2 +1,9 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus quis fringilla sapien. Pellentesque et ligula erat. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis fringilla eu velit a tincidunt. Suspendisse at est id tellus feugiat blandit. Aliquam egestas sapien tellus, nec eleifend lacus porttitor eu. Sed ullamcorper velit eu augue ultricies, nec lacinia mauris dignissim. Nullam vestibulum metus a congue auctor. Curabitur sagittis purus vitae turpis gravida, non egestas mi consectetur. Vivamus fringilla ipsum felis, sit amet gravida lorem lacinia in. Vestibulum nec tincidunt orci, sed pharetra velit.
-
+# Conclusiones
+* El dispositivo ha sido diseñado y desarrollado de manera satisfactoria, superando desafíos significativos en su proceso de creación. Una de las innovaciones clave en esta solución fue la sustitución del termo controlador y el regulador convencionales por el ESP32
+# Recomendaciones para trabajos futuros
+* Sugerimos, en primer lugar, la elaboración de un diagrama detallado que describa las tareas a realizar en el proyecto y asignar a cada integrante las responsabilidades correspondientes. Además, recomendamos establecer fechas límite para cada fase del proyecto. En nuestro caso, experimentamos retrasos significativos en la construcción de la máquina, lo que resultó en la incapacidad de cumplir con todas las funciones inicialmente planificadas.
+* Considerar como punto de referencia el petamentor versión 2, ya que la primera versión incluye engranajes innecesarios que podrían ser eliminados mediante el uso de una base diferente.
+*Antes de comenzar el proyecto, sería prudente examinar qué partes y componentes están disponibles para el grupo y si cumplen satisfactoriamente su función. Esto es especialmente relevante debido a que el motor recomendado resulta difícil de encontrar en Colombia a precios accesibles.
+# Referentes
+Petamentor 2: https://petamentor2.com/
+Petamentor 1: https://www.thingiverse.com/thing:6090725
