@@ -5,13 +5,16 @@ Como se menciono en [Diseño de la solución](https://github.com/LuisARodriguezA
 A esta están fijada todas las partes del [PETinador](https://github.com/LuisARodriguezA/PETinador), en nuestro caso utilizamos una base de madera roble común reciclada, a esta se le agregaron las diferentes partes descritas en este documento. Esta base es importante pues da rigidez y estructura al resto del proyecto, que debido a su escala requiere del uso de elementos pesados como lo son la fuente de poder de 12V al igual que la estructura para el _hotend_.
 
 ### Fuente de alimentación
-Para la fuente de alimentación se implemento un 
+Para la fuente de alimentación se implemento un motor DC de 12V como se recomienda en las fuentes consultadas para el proyecto, este funciona de manera continua para poder enrollar el PET que va siendo extruido por el sistema, este funciona además a una velocidad constante recomendada por las fuentes consultadas. 
 
 ### Bloque o _hotend_
+El _hotend_ escogido hace parte de la lista de partes de la impresora Ender 3v2, se vende como repuesto para la misma y fue conectado a un bloque de calor de aluminio estándar para impresoras 3D medianas.
 
 ### _Winder_
+El sistema para el _winder_ fue tomado directamente del proyecto de [Petamentor2](https://petamentor2.com/), con un mecanismo engranado hecho con impresión 3D. La meta es que en futuras iteraciones este se puedas hacer en el mismo material PET que proporciona la máquina.
 
 ### Almacenamiento y alimentador
+El sistema de alimentación va de la mano con el _winder_ y es un carrete con una capacidad de 500g de material que esta programado para ser alrededor de 20 botellas de 1.5l de PET.
 
 ### Piezas impresas en 3D
 
