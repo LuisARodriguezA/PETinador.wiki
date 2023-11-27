@@ -10,7 +10,8 @@ Aquí algunas imágenes de nuestro trabajo
 [[https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/20231002_093818.jpg|Control con ESP32]]
 
 ## Fuentes
-Para leer un resumen muy una descipción de nuestros objetivos puedes referirte a:
+Para leer un resumen detallado, la descripción de nuestros objetivos puedes referirte a:
+* [README.md](https://github.com/LuisARodriguezA/PETinador#readme)
 * [Resumen](https://github.com/LuisARodriguezA/PETinador/blob/main/001%20IngeniaFuturo/RESUMENPETinadorExtrusora%20de%20filamentoPET_RUBIANO_TELLEZ.pdf)
 * [Póster explicativo](https://github.com/LuisARodriguezA/PETinador/blob/main/001%20IngeniaFuturo/POSTERPETinador_RUBIANO_TELLEZ.pptx.pdf)
 * [Presentación promocional](https://www.canva.com/design/DAFsw-j3sCE/FWs0MX6IstmFjjXjnOOsIA/view)
