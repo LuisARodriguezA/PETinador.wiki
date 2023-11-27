@@ -12,3 +12,11 @@ Para la fuente de alimentación se implemento un
 ### _Winder_
 
 ### Almacenamiento y alimentador
+
+### Piezas impresas en 3D
+
+![image](https://github.com/LuisARodriguezA/PETinador/assets/147554318/5375ef36-b582-43ca-9d16-bfef20b09df2)
+_Foto de las piezas hechas por impresión 3D tales como soportes, engranajes, marcos, etc._
+
+![image](https://github.com/LuisARodriguezA/PETinador/assets/147554318/f19090b3-5dda-4392-a63a-4b875d2c0858)
+_Foto de las piezas hechas por impresión 3D de piezas ensambladas_
