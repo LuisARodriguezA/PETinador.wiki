@@ -1,2 +1,8 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus quis fringilla sapien. Pellentesque et ligula erat. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis fringilla eu velit a tincidunt. Suspendisse at est id tellus feugiat blandit. Aliquam egestas sapien tellus, nec eleifend lacus porttitor eu. Sed ullamcorper velit eu augue ultricies, nec lacinia mauris dignissim. Nullam vestibulum metus a congue auctor. Curabitur sagittis purus vitae turpis gravida, non egestas mi consectetur. Vivamus fringilla ipsum felis, sit amet gravida lorem lacinia in. Vestibulum nec tincidunt orci, sed pharetra velit.
+## Diagramas de flujo sobre las diferentes tareas que realiza el proyecto
+
+## Código sobre las diferentes pruebas unitarias de sensores y actuadores
+
+## Diagramas o código explicado sobre el cómo interactúa con otras interfaces
+
+## Otros códigos y plataformas usadas (Nodejs, appinventor, etc).
 
