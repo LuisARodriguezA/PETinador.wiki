@@ -19,6 +19,6 @@ En el año 2023, buscamos reducir los costos de impresión 3D al proporcionar un
 [Poster](https://github.com/LuisARodriguezA/PETinador/blob/8c4af4d4cf052cd8c6f35a62bd9d934c8a4db28a/001%20IngeniaFuturo/POSTERPETinador_RUBIANO_TELLEZ.pptx.pdf)
 
 ## Banner
-
+![image](https://github.com/LuisARodriguezA/PETinador/assets/147554318/38a1191d-28b3-4726-a9d2-de11844e2087)
 
 ## Video
