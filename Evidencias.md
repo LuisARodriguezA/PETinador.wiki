@@ -18,6 +18,10 @@ _Foto del motor en el engranaje_
 
 ## Cargador
 En este caso se necesitaba un cargador de 12V. Algo que cumplimos, pero no revisamos el amperaje. Esto resulto con que tuviéramos que utilizar otro cargador debido a que el que compramos solo daba 12 Watts y no 40 Watts, algo que era necesario para que el calentador funcionara.
+
+![fc715c06-197c-49f5-b610-1535869c877f](https://github.com/LuisARodriguezA/PETinador/assets/147554318/c14ebc1a-7431-4eaf-953e-b447e0e5da62)
+_Foto del cargador que compramos y el que tuvimos que utilizar (el mas grande)_
+
 ## Transistores
 A partir del circuito que se planteo en clase se omitió una resistencia que impidiera que el transistor no recibiera todo el amperaje de la fuente y se encendiera en llamas. Esto desemboco en un retraso en el proyecto y replantearnos el circuito como tal.
 
