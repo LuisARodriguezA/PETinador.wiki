@@ -20,3 +20,5 @@ _Foto del diseño de la PCB del PETinador_
 
 ![1bf01c05-0b20-40c8-b9ba-401d05101097](https://github.com/LuisARodriguezA/PETinador/assets/147554318/bdcde407-5944-4577-8f8f-20365ff17686)
 _Diseño final de la PCB en 3D_
+
+## Implementación PCB
