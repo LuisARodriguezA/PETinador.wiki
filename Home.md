@@ -23,6 +23,5 @@ En el año 2023, buscamos reducir los costos de impresión 3D al proporcionar un
 
 ## Video
 En el presente video se mostraran los siguientes items:
-*La problemática
-*La solución planteada
-*El funcionamiento del proyecto desde el punto de vista del usuario.
+* La problemática.
+* La solución planteada
