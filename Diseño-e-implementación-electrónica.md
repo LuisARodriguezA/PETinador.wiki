@@ -3,8 +3,9 @@ El diseño se divide fundamentalmente en dos partes principales: el sensor de te
 
 Cuando se emite una señal por el pin, el transistor NPN se activa al recibir tres voltios en la base. Esta activación cierra el circuito que conduce a GD, reduciendo así los voltios en la base del primer transistor a cero, lo que provoca su activación. Este proceso genera calor en la entrada y, por ende, en el calentador.
 
-
 En caso de desactivarse la base del primer transistor, se permitiría que doce voltios fluyeran hacia la base del segundo transistor, evitando la activación del calentador. El control de la activación de este pin, se logra a través de una lectura resistiva de un sensor Pt100 de temperatura. Por lo cual, al realizar diversos cálculos se llega a una cantidad de resistencia equivalente a la temperatura deseada para poder condicionar la salida de voltaje del ESP32.
+
+![Simulación Circuito Qucs Transistores](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/imagen.png)
 
 Adicionalmente, el circuito incluye un conector Jack para suministrar los doce voltios necesarios. Asimismo, se integra un regulador de voltaje (A.M.S. 1117) que, conectado a G.N.D., convierte los doce voltios de entrada en cinco voltios de salida, destinados a alimentar el ESP32. Por último, se incorpora un capacitor que, según la explicación del profesor, se conecta al ESP32 y al G.N.D., brindando mayor estabilidad al sistema.
 
