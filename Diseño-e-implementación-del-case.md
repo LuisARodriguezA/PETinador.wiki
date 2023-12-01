@@ -12,7 +12,7 @@ Este fue el archivo realizado para el corte:
 2. Archivo dwg
 
 Y finalmente el resultado final:
-1. Resultado 
+![Resultado](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/Resultado.jpeg)
 
 ### Fuente de alimentación
 Para la fuente de alimentación se implemento un motor DC de 12V como se recomienda en las fuentes consultadas para el proyecto, este funciona de manera continua para poder enrollar el PET que va siendo extruido por el sistema, este funciona además a una velocidad constante recomendada por las fuentes consultadas. 
