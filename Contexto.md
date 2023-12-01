@@ -18,6 +18,9 @@ Aquí algunas imágenes de nuestro trabajo
 [[https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/20230828_091844.jpg|Primer clase de electrónica]]
 [[https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/20231002_093818.jpg|Control con ESP32]]
 
+## Cronograma
+![Calendario](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/Calendario.jpeg)
+
 ## Fuentes
 Para leer un resumen detallado, la descripción de nuestros objetivos puedes referirte a:
 * [README.md](https://github.com/LuisARodriguezA/PETinador#readme)
