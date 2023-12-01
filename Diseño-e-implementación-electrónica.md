@@ -20,7 +20,7 @@ _Esquema del circuito del PETinador_
 
 _Foto del diseño de la PCB del PETinador_
 
-![1bf01c05-0b20-40c8-b9ba-401d05101097](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/imagen-removebg-preview.png)
+![1bf01c05-0b20-40c8-b9ba-401d05101097](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/3dview.png)
 _Diseño final de la PCB en 3D_
 
 ## Implementación PCB
