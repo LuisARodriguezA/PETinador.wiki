@@ -1,6 +1,10 @@
 ## Imagenes sobre los diseños creados sobre las tecnologías a usar
 ### Circuito
-El diseño se divide fundamentalmente en dos partes principales: el sensor de temperatura y el calentador. En un momento dado, nos enfrentamos a la necesidad de adquirir un transistor, específicamente uno de tipo PNP en lugar de NPN, lo cual resolvimos incorporando otro transistor (NPN) para facilitar el cambio, garantizando que recibiera cero voltios en la entrada cada vez que enviábamos una señal a través de uno de los pines del Esp32.
+El diseño se divide fundamentalmente en dos partes principales: el sensor de temperatura y el calentador. En un momento dado, nos enfrentamos a la necesidad de adquirir un transistor, específicamente uno de tipo PNP en lugar de NPN, lo cual resolvimos incorporando otro transistor (NPN) para facilitar el cambio, garantizando que recibiera cero voltios en la entrada cada vez que enviábamos una señal a través de uno de los pines del Esp32. Esta info viene de la gran colaboración que nos proporciono el profe Jhonny para el planteamiento base del esquemático:
+
+* Imageen
+* Imageen 2
+
 
 Cuando se emite una señal por el pin, el transistor NPN se activa al recibir tres voltios en la base. Esta activación cierra el circuito que conduce a GND, reduciendo así los voltios en la base del primer transistor a cero, lo que provoca su activación. Este proceso genera calor en la entrada y, por ende, en el calentador.
 
