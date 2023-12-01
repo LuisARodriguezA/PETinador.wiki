@@ -31,7 +31,8 @@ _Diseño final de la PCB en 3D_
 
 ## Implementación PCB
 
-_Fotografías de la PCB fabricada_
+![](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/Pcb1.jpeg)
+![](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/Pcb2.jpeg)
 
 _Imagen de la PCB con componentes soldados_
 
