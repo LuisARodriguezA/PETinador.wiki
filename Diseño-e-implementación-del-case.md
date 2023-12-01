@@ -9,7 +9,7 @@ Asimismo se realizo un modelo 3d para la caja hecha a partir de cortado laser qu
 ![](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/CajaCircuitos.jpg)
 
 Este fue el archivo realizado para el corte:
-![Dwg](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/Resultado.jpeg)
+[Dwg](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/Resultado.jpeg)
 
 Y finalmente el resultado final:
 ![Resultado](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/Resultado.jpeg)
