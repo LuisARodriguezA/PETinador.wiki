@@ -18,6 +18,7 @@ Adicionalmente, el circuito incluye un conector Jack para suministrar los doce v
 _Foto del circuito general del PETinador_
 
 ## Diseño de PCB en KiCad
+[Circuito pdf](https://github.com/LuisARodriguezA/PETinador/blob/main/003%20Hardware/circuit_pdf.pdf)
 ![daa8461f-38b8-4e06-9164-b40a8fbf9f47](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/CircuitoPCB.jpeg)
 _Esquema del circuito del PETinador_
 
