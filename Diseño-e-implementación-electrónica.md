@@ -16,7 +16,7 @@ _Foto del circuito general del PETinador_
 ![daa8461f-38b8-4e06-9164-b40a8fbf9f47](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/CircuitoPCB.jpeg)
 _Esquema del circuito del PETinador_
 
-![d3a70428-135a-4d30-a6f1-a2d42a1c8344](https://github.com/LuisARodriguezA/PETinador/assets/147554318/c15fd36f-3bf4-4b4b-a43a-16714dc4a022)
+![d3a70428-135a-4d30-a6f1-a2d42a1c8344](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/PCB%20Footprint.png)
 
 _Foto del diseño de la PCB del PETinador_
 
