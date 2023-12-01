@@ -10,6 +10,8 @@ Cuando se emite una señal por el pin, el transistor NPN se activa al recibir tr
 
 En caso de desactivarse la base del primer transistor, se permitiría que doce voltios fluyeran hacia la base del segundo transistor, evitando la activación del calentador. El control de la activación de este pin, se logra a través de una lectura resistiva de un sensor Pt100 de temperatura. Por lo cual, al realizar diversos cálculos se llega a una cantidad de resistencia equivalente a la temperatura deseada para poder condicionar la salida de voltaje del ESP32.
 
+[Archivo de Qucs](https://github.com/LuisARodriguezA/PETinador/blob/main/004%20Software/Simulation.sch)
+
 ![Simulación Circuito Qucs Transistores](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/imagen.png)
 
 Adicionalmente, el circuito incluye un conector Jack para suministrar los doce voltios necesarios. Asimismo, se integra un regulador de voltaje (A.M.S. 1117) que, conectado a G.N.D., convierte los doce voltios de entrada en cinco voltios de salida, destinados a alimentar el ESP32. Por último, se incorpora un capacitor que, según la explicación del profesor, se conecta al ESP32 y al G.N.D., brindando mayor estabilidad al sistema.
