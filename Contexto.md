@@ -22,9 +22,6 @@ Aquí algunas imágenes de nuestro trabajo
 En un principio se planteo el siguiente cronograma. Sin embargo, existieron diversos contratiempos que retrasaron la fabricación y división de tareas.
 ![Calendario](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/Calendario.jpeg)
 
-## Poster
-![](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/IngeniaFuturo.jpeg)
-
 ## Fuentes
 Para leer un resumen detallado, la descripción de nuestros objetivos puedes referirte a:
 * [README.md](https://github.com/LuisARodriguezA/PETinador#readme)
