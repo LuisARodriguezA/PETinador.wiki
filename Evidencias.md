@@ -1,4 +1,4 @@
-# Ensable
+# Ensamble
 ### En el ensamblaje de la maquina nos percatamos de varios problemas. Algunos de ellos son: 
 
 ## Tolerancias de impresión:
