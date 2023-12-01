@@ -16,9 +16,11 @@ El proyecto se enfoca en reducir los desechos plásticos en vertederos y océano
 En el año 2023, buscamos reducir los costos de impresión 3D al proporcionar una fuente de filamento económico y sostenible, alineándonos con el Objetivo de Desarrollo Sostenible (ODS) 9. Nuestro proyecto se propone como una solución fundamental para abordar la necesidad de una fuente sostenible de filamento, contribuyendo así a la construcción de un futuro más ecológico y limpio.
 
 ## Poster o Brochure
+El poster a continuación fue aquel utilizado en el encuentro ingenia futuro en el cual se pueden visualizar algunos de los planteamientos del proyecto:
 [Poster](https://github.com/LuisARodriguezA/PETinador/blob/8c4af4d4cf052cd8c6f35a62bd9d934c8a4db28a/001%20IngeniaFuturo/POSTERPETinador_RUBIANO_TELLEZ.pptx.pdf)
 
 ## Banner
+El siguiente Banner se puede ver parte del resultado de nuestro proyecto:
 ![image](https://github.com/LuisARodriguezA/PETinador/assets/147554318/38a1191d-28b3-4726-a9d2-de11844e2087)
 
 ## Video
