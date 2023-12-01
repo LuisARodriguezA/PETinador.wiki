@@ -1,6 +1,6 @@
 ## Código
 ## Explicación del codigo
-Se importan las librerías correspondientes para el manejo de los pines y los intervalos de tiempo. Luego de esto, se definen dos funciones principales que definen el comportamiento continuo del esp32 y su circuito:
+Se importan las librerías correspondientes para el manejo de los pines y los intervalos de tiempo. Se definen los pines a utilizar y cada uno de los puertos de ADC estipulados.
 ```
 import machine, time
 from machine import ADC
