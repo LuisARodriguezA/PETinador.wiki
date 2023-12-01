@@ -29,3 +29,9 @@ _Foto del diseño de la PCB del PETinador_
 _Diseño final de la PCB en 3D_
 
 ## Implementación PCB
+
+_Fotografías de la PCB fabricada_
+
+_Imagen de la PCB con componentes soldados_
+
+_Imagen de la PCB con los sensores, actuadores y demás componentes interconectados_
