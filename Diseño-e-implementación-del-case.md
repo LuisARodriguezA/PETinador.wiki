@@ -8,6 +8,12 @@ Asimismo se realizo un modelo 3d para la caja hecha a partir de cortado laser qu
 
 1. Imagen 3d.
 
+Este fue el archivo realizado para el corte:
+2. Archivo dwg
+
+Y finalmente el resultado final:
+1. Resultado 
+
 ### Fuente de alimentación
 Para la fuente de alimentación se implemento un motor DC de 12V como se recomienda en las fuentes consultadas para el proyecto, este funciona de manera continua para poder enrollar el PET que va siendo extruido por el sistema, este funciona además a una velocidad constante recomendada por las fuentes consultadas. 
 
