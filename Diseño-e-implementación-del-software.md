@@ -42,4 +42,4 @@ while True:
     conv(temp())
 ```  
 ## Diagrama de Flujo
-![Diagrama de Flujo](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/Diagrama%20de%20Flujo(3).png)
+![Diagrama de Flujo](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/DiagramaDeFlujoSip.png)
