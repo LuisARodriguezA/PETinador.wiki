@@ -22,3 +22,7 @@ En el año 2023, buscamos reducir los costos de impresión 3D al proporcionar un
 ![image](https://github.com/LuisARodriguezA/PETinador/assets/147554318/38a1191d-28b3-4726-a9d2-de11844e2087)
 
 ## Video
+En el presente video se mostraran los siguientes items:
+*La problemática
+*La solución planteada
+*El funcionamiento del proyecto desde el punto de vista del usuario.
