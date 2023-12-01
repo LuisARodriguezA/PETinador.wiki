@@ -4,6 +4,8 @@
 * Juan Camilo Guevara Hernandez
 * Freiman Santiago Cepeda Sanchez
 * Luis Alejandro Rodriguez Arenas
+## Poster
+![](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/IngeniaFuturo.jpeg)
 ## Descripción y/o Introducción
 Nuestro proyecto aborda la creciente problemática global de los residuos plásticos en un contexto en el que aproximadamente el 79% de las 6.3 billones de toneladas de plástico producido desde 1950 hasta 2015 se acumula en vertederos o contamina el entorno natural. Presentamos un prototipo de extrusora de filamento que transforma botellas de plástico en material para impresión 3D. En este proyecto, exploraremos el diseño y desarrollo satisfactorio del dispositivo, superando desafíos significativos en su proceso de creación, destacando la sustitución del termocontrolador y el regulador convencionales por el ESP32 como una innovación clave.
 
