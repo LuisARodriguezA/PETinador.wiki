@@ -27,13 +27,16 @@ def temp():
         count += 1
     print(total/count)
     return total/count
-
+```
+- conv(tem): En este caso, esta función toma como argumento tem que es la resistividad del Pt100 el cúal es retornado por temp(). En este caso, esta función solo se encarga de confirmar el estado de la resistencia. Si es menor a los 73, enciende el heater, caso contrario, apaga el pin para poder controlar la temperatura dentro de ese rango.
+```
 def conv(tem):
     if tem < 73:
         pin_heater.on()
     elif tem >= 83:
         pin_heater.off()
-    
+Por ultimo es llamada la función dentro de un bucle while que llama a ambas funciones para poder ejecutarse durante todo momento en el que se inicialice el circuito.
+``` 
 while True:
     conv(temp())
 ```  
