@@ -6,7 +6,7 @@ A esta están fijada todas las partes del [PETinador](https://github.com/LuisARo
 
 Asimismo se realizo un modelo 3d para la caja hecha a partir de cortado laser que se realizo en MDF en el servicio de laboratorios ofrecido por la universidad:
 
-1. [Imagen 3d](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/CajaCircuitos.jpg)
+![](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/CajaCircuitos.jpg)
 
 Este fue el archivo realizado para el corte:
 2. Archivo dwg
