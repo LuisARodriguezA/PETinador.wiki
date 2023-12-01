@@ -37,5 +37,7 @@ _Diseño final de la PCB en 3D_
 ![](https://github.com/LuisARodriguezA/PETinador/blob/main/002%20Fotos%20y%20videos%20ELEC/Pcb2.jpeg)
 
 _Imagen de la PCB con componentes soldados_
-
+![WhatsApp Image 2023-12-01 at 10 51 53](https://github.com/LuisARodriguezA/PETinador/assets/144032031/77651ef0-f591-4a7b-979c-877da9fe8aaa)
+![WhatsApp Image 2023-12-01 at 10 52 32](https://github.com/LuisARodriguezA/PETinador/assets/144032031/97e9293d-2f20-42d6-ab02-6d0296b69c21)
 _Imagen de la PCB con los sensores, actuadores y demás componentes interconectados_
+![WhatsApp Image 2023-12-01 at 10 49 38](https://github.com/LuisARodriguezA/PETinador/assets/144032031/c6ac8b91-6457-49f9-a818-4b74bff642be)
