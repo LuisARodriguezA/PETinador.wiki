@@ -35,6 +35,7 @@ def conv(tem):
         pin_heater.on()
     elif tem >= 83:
         pin_heater.off()
+```
 Por ultimo es llamada la función dentro de un bucle while que llama a ambas funciones para poder ejecutarse durante todo momento en el que se inicialice el circuito.
 ``` 
 while True:
