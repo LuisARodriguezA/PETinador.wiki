@@ -13,7 +13,7 @@ Adicionalmente, el circuito incluye un conector Jack para suministrar los doce v
 _Foto del circuito general del PETinador_
 
 ## PCB
-![daa8461f-38b8-4e06-9164-b40a8fbf9f47](https://github.com/LuisARodriguezA/PETinador/assets/147554318/c931b367-1129-4d96-aa56-4f9ed3698621)
+![daa8461f-38b8-4e06-9164-b40a8fbf9f47](https://github.com/LuisARodriguezA/PETinador/)
 _Esquema del circuito del PETinador_
 
 ![d3a70428-135a-4d30-a6f1-a2d42a1c8344](https://github.com/LuisARodriguezA/PETinador/assets/147554318/c15fd36f-3bf4-4b4b-a43a-16714dc4a022)
