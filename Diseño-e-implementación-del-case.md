@@ -4,6 +4,10 @@ Como se menciono en [Diseño de la solución](https://github.com/LuisARodriguezA
 ### Base de madera
 A esta están fijada todas las partes del [PETinador](https://github.com/LuisARodriguezA/PETinador), en nuestro caso utilizamos una base de madera roble común reciclada, a esta se le agregaron las diferentes partes descritas en este documento. Esta base es importante pues da rigidez y estructura al resto del proyecto, que debido a su escala requiere del uso de elementos pesados como lo son la fuente de poder de 12V al igual que la estructura para el _hotend_.
 
+Asimismo se realizo un modelo 3d para la caja hecha a partir de cortado laser que se realizo en MDF en el servicio de laboratorios ofrecido por la universidad:
+
+1. Imagen 3d.
+
 ### Fuente de alimentación
 Para la fuente de alimentación se implemento un motor DC de 12V como se recomienda en las fuentes consultadas para el proyecto, este funciona de manera continua para poder enrollar el PET que va siendo extruido por el sistema, este funciona además a una velocidad constante recomendada por las fuentes consultadas. 
 
