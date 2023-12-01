@@ -1,18 +1,18 @@
 ## Código
 ## Explicación del codigo
 Se importan las librerías correspondientes para el manejo de los pines y los intervalos de tiempo. Luego de esto, se definen dos funciones principales que definen el comportamiento continuo del esp32 y su circuito:
-``
+```
 import machine, time
 from machine import ADC
 pin_heater = machine.Pin(4, machine.Pin.OUT)
 led = machine.Pin(35, machine.Pin.IN)
 inp = ADC(led)
 
-``
+```
 - Temp(_): Donde se establece toda la lógica para hallar el valor de la resistencia dentro del PT100, este valor se halla a través de un puerto ADC conectado al esp32, el cúal retorna el valor en 16 bits del voltaje que registra. Este valor es convertido a voltios a través de una regla de tres.
 El valor es restado con 3v3, para hallar el voltaje que sobra dentro del circuito. Se halla la intensidad del circuito a través del paso anterior y teniendo en cuenta la resistencia que se colocó en el divisor de voltaje del circuito(500). Con este valor, se puede hallar la resistencia del Pt100, dividiendo el voltaje leído del ADC dividido entre la intensidad anterior. Por ultimo se toma un promedio de 1000 datos debido al ruido dentro del circuito.
 
-
+```
 def temp():
     total = 0 
     count = 0
@@ -36,4 +36,4 @@ def conv(tem):
     
 while True:
     conv(temp())
-``  
+```  
