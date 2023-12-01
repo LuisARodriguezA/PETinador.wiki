@@ -5,4 +5,5 @@ Nuestro proyecto parte del repositorio del proyecto [Petamentor2](https://petame
 # [Diagrama de caja negra]()
 Para el desarrollo de nuestro diagrama de caja negra se propusieron las siguientes entregas:
 * [Lluvia de ideas para la caja negra](https://github.com/LuisARodriguezA/PETinador/blob/main/005%20Documentaci%C3%B3n/20230904%20Diagrama%20de%20caja%20negra.md)
-* [Caja negra en Excalidraw](https://excalidraw.com/#room=cbb40e3064d11075ab08,qYdC7ra-yD-O6eAAX8wNqA)
+
+* [Caja negra en Excalidraw]()
