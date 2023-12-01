@@ -2,7 +2,10 @@
 El proyecto PETinador nace como respuesta a la latente necesidad de la comunidad universitaria de la [UNAL](https://unal.edu.co/) sobre el acceso a tecnologías de impresión 3D. Aunque es verdad que la universidad presenta varios espacios para realizar impresiones de alta calidad, todavía existe un gran obstáculo para el estudiante promedio al comprar o financiar el material PLA usado en estas impresiones.
 
 ## Objetivos
----
+
+- Fomentar la innovación tecnológica con un enfoque sostenible en la manufactura aditiva y la gestión de residuos plásticos, en línea con el ODS 9, para mejorar la eficiencia de la cadena de producción y promover la reutilización de recursos.
+- Reducir la cantidad de desechos plásticos en vertederos y océanos mediante la conversión de botellas de plástico en material para impresión 3D, en congruencia con el ODS 12, impulsando así la economía circular y la producción sostenible.
+
 
 ## Alcance
 ---
