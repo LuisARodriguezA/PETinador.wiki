@@ -8,7 +8,7 @@ El proyecto PETinador nace como respuesta a la latente necesidad de la comunidad
 
 
 ## Alcance
----
+Nuestra **Iniciativa de creación de filamento de impresión 3D** a partir de botellas de PET no solo aborda la sostenibilidad y la reducción de costos, sino que también tiene el potencial de convertirse en una **plataforma educativa** para estudiantes de diversas disciplinas. Además, podemos explorar la colaboración con la comunidad local y otras organizaciones **para llevar la tecnología de impresión 3D a un público más amplio, promoviendo un enfoque más sostenible y colaborativo.**
 
 ## Desarrollo
 Este proyecto se desarrollo en el espacio de la clase de [**Taller de Ingeniería Electrónica**](https://liascript.github.io/course/?https://raw.githubusercontent.com/johnnycubides/taller-ing-electronical-UNAL/main/README.md#1) en la [**Universidad Nacional de Colombia**](https://unal.edu.co/) a lo largo de la cual se realizaron clases magistrales alrededor de los temas de electrónica básica. Los apuntes realizados durante estas clases se pueden encontrar en la carpeta [000 Apuntes](https://github.com/LuisARodriguezA/PETinador/tree/main/000%20Apuntes) al igual que los videos y fotos en [002 Fotos y videos ELEC](https://github.com/LuisARodriguezA/PETinador/tree/main/002%20Fotos%20y%20videos%20ELEC)
